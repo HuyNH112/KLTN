@@ -1,0 +1,2 @@
+test_name,status,strict_errors,warnings,obs_ifetch,obs_load,obs_store,obs_ic_ar,obs_dc_ar,obs_dc_aw,obs_domino_fire,obs_domino_pf_req
+uvm_soc_sideband_smoke_test,PASS,0,0,3160,252,162,72,172,87,30,20

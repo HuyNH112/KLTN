@@ -1,0 +1,859 @@
+C:/KLTN/work/rtl/dcache/common/hpdcache_sram_wbyteenable.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/hpdcache_sram_wbyteenable.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_sram_wbyteenable
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_sram_wbyteenable.sv(27): (vlog-13314) Defaulting port 'wdata' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_sram_wbyteenable.sv(28): (vlog-13314) Defaulting port 'wbyteenable' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_sram_wbyteenable.sv(32): (vlog-13314) Defaulting port 'err_inj_msk_i' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+
+Top level modules:
+	hpdcache_sram_wbyteenable
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/hpdcache_regbank_wmask_1rw.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/hpdcache_regbank_wmask_1rw.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_regbank_wmask_1rw
+
+Top level modules:
+	hpdcache_regbank_wmask_1rw
+
+} {} {}} C:/KLTN/work/rtl/dcache/utils/ecc/prim_secded_36_29_dec.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/utils/ecc/prim_secded_36_29_dec.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module prim_secded_36_29_dec
+
+Top level modules:
+	prim_secded_36_29_dec
+
+} {} {}} C:/KLTN/work/rtl/dcache/hpdcache_ctrl_pe.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/hpdcache_ctrl_pe.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_ctrl_pe
+-- Importing package hpdcache_pkg
+
+Top level modules:
+	hpdcache_ctrl_pe
+
+} {} {}} C:/KLTN/work/rtl/dcache/hpdcache_rtab.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/hpdcache_rtab.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_rtab
+-- Importing package hpdcache_pkg
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_rtab.sv(55): (vlog-13314) Defaulting port 'alloc_deps_i' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+
+Top level modules:
+	hpdcache_rtab
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/hpdcache_data_resize.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/hpdcache_data_resize.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_data_resize
+-- Importing package hpdcache_pkg
+
+Top level modules:
+	hpdcache_data_resize
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/hpdcache_regbank_wbyteenable_1rw.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/hpdcache_regbank_wbyteenable_1rw.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_regbank_wbyteenable_1rw
+
+Top level modules:
+	hpdcache_regbank_wbyteenable_1rw
+
+} {} {}} C:/KLTN/work/rtl/dcache/hpdcache_victim_random.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/hpdcache_victim_random.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_victim_random
+-- Importing package hpdcache_pkg
+
+Top level modules:
+	hpdcache_victim_random
+
+} {} {}} C:/KLTN/work/rtl/dcache/hpdcache_memctrl.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/hpdcache_memctrl.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_memctrl
+-- Importing package hpdcache_pkg
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_memctrl.sv(467): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_memctrl.sv(467): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_memctrl.sv(468): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_memctrl.sv(469): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_memctrl.sv(470): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_memctrl.sv(470): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_memctrl.sv(471): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_memctrl.sv(472): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_memctrl.sv(473): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_memctrl.sv(475): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_memctrl.sv(758): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_memctrl.sv(758): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_memctrl.sv(759): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_memctrl.sv(759): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_memctrl.sv(760): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_memctrl.sv(764): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+
+Top level modules:
+	hpdcache_memctrl
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/hpdcache_decoder.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/hpdcache_decoder.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_decoder
+
+Top level modules:
+	hpdcache_decoder
+
+} {} {}} C:/KLTN/work/rtl/dcache/utils/ecc/prim_secded_72_64_dec.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/utils/ecc/prim_secded_72_64_dec.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module prim_secded_72_64_dec
+
+Top level modules:
+	prim_secded_72_64_dec
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_wmask_1rw.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_wmask_1rw.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_sram_wmask_1rw
+** Warning: C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_wmask_1rw.sv(26): (vlog-13314) Defaulting port 'wdata' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_wmask_1rw.sv(27): (vlog-13314) Defaulting port 'wmask' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+
+Top level modules:
+	hpdcache_sram_wmask_1rw
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/hpdcache_prio_bin_encoder.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/hpdcache_prio_bin_encoder.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_prio_bin_encoder
+
+Top level modules:
+	hpdcache_prio_bin_encoder
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/hpdcache_mux.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/hpdcache_mux.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_mux
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_mux.sv(67): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_mux.sv(68): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_mux.sv(68): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_mux.sv(69): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_mux.sv(77): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_mux.sv(78): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_mux.sv(78): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_mux.sv(79): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+
+Top level modules:
+	hpdcache_mux
+
+} {} {}} C:/KLTN/work/rtl/dcache/hpdcache_flush.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/hpdcache_flush.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_flush
+-- Importing package hpdcache_pkg
+
+Top level modules:
+	hpdcache_flush
+
+} {} {}} C:/KLTN/work/rtl/dcache/hpdcache_wbuf.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/hpdcache_wbuf.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_wbuf
+-- Importing package hpdcache_pkg
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_wbuf.sv(283): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_wbuf.sv(283): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_wbuf.sv(286): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_wbuf.sv(288): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_wbuf.sv(295): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_wbuf.sv(295): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_wbuf.sv(296): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+
+Top level modules:
+	hpdcache_wbuf
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_1rw.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_1rw.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_sram_1rw
+** Warning: C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_1rw.sv(26): (vlog-13314) Defaulting port 'wdata' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+
+Top level modules:
+	hpdcache_sram_1rw
+
+} {} {}} C:/KLTN/work/rtl/dcache/hpdcache_amo.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/hpdcache_amo.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_amo
+-- Importing package hpdcache_pkg
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_amo.sv(34): (vlog-13314) Defaulting port 'op_i' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+
+Top level modules:
+	hpdcache_amo
+
+} {} {}} C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_ctrl
+-- Importing package hpdcache_pkg
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(65): (vlog-13314) Defaulting port 'core_req_pma_i' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1263): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1264): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1266): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1267): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1268): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1269): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1270): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1272): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1273): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1274): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1275): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1276): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1277): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1279): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1280): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1282): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1283): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1287): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1291): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1292): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1297): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1299): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1300): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1301): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1303): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1305): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1313): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1315): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1320): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1321): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1323): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1324): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1328): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1330): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1331): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1336): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1337): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1338): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1342): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1343): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1345): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1346): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1350): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1352): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1353): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1436): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1438): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1439): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1440): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1441): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1442): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1445): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1446): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1447): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1448): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1449): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1450): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1452): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1455): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1456): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1457): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1459): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1464): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1465): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1466): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1470): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1473): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1475): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1478): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1480): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1484): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1487): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1488): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1489): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1491): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1494): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1495): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1500): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1502): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1504): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1507): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1508): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1509): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1511): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1514): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1461): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1464): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1465): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1466): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1470): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1473): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1475): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1478): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1480): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1484): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1487): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1488): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1489): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1491): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1494): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1495): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1500): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1502): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1504): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1507): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1508): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1509): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1511): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1514): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1558): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1560): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1563): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1564): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1569): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1571): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1574): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1575): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1578): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1579): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1555): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1558): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1560): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1563): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1564): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1569): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1571): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1574): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1575): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1578): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1579): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1581): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1582): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1591): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1593): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1595): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1587): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1591): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1593): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_ctrl.sv(1595): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+
+Top level modules:
+	hpdcache_ctrl
+
+} {} {}} C:/KLTN/work/rtl/dcache/hpdcache_victim_plru.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/hpdcache_victim_plru.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_victim_plru
+-- Importing package hpdcache_pkg
+
+Top level modules:
+	hpdcache_victim_plru
+
+} {} {}} C:/KLTN/work/rtl/dcache/utils/ecc/prim_secded_36_29_enc.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/utils/ecc/prim_secded_36_29_enc.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module prim_secded_36_29_enc
+
+Top level modules:
+	prim_secded_36_29_enc
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/hpdcache_1hot_to_binary.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/hpdcache_1hot_to_binary.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_1hot_to_binary
+
+Top level modules:
+	hpdcache_1hot_to_binary
+
+} {} {}} C:/KLTN/work/rtl/dcache/domino_trigger_detector.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/domino_trigger_detector.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling package domino_trigger_detector_sv_unit
+-- Importing package domino_pkg
+-- Compiling module domino_trigger_detector
+
+Top level modules:
+	domino_trigger_detector
+
+} {} {}} C:/KLTN/work/tb/dcache/dcache_tb_pkg.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/tb/dcache/dcache_tb_pkg.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling package dcache_tb_pkg
+-- Importing package hpdcache_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/hpdcache_fxarb.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/hpdcache_fxarb.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_fxarb
+
+Top level modules:
+	hpdcache_fxarb
+
+} {} {}} C:/KLTN/work/rtl/dcache/hwpf_stride/hwpf_stride.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/hwpf_stride/hwpf_stride.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hwpf_stride
+-- Importing package hwpf_stride_pkg
+-- Importing package hpdcache_pkg
+** Warning: C:/KLTN/work/rtl/dcache/hwpf_stride/hwpf_stride.sv(50): (vlog-13314) Defaulting port 'csr_base_i' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: C:/KLTN/work/rtl/dcache/hwpf_stride/hwpf_stride.sv(52): (vlog-13314) Defaulting port 'csr_param_i' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: C:/KLTN/work/rtl/dcache/hwpf_stride/hwpf_stride.sv(54): (vlog-13314) Defaulting port 'csr_throttle_i' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+
+Top level modules:
+	hwpf_stride
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/hpdcache_fifo_reg_initialized.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/hpdcache_fifo_reg_initialized.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_fifo_reg_initialized
+
+Top level modules:
+	hpdcache_fifo_reg_initialized
+
+} {} {}} C:/KLTN/work/rtl/dcache/utils/ecc/prim_secded_72_64_enc.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/utils/ecc/prim_secded_72_64_enc.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module prim_secded_72_64_enc
+
+Top level modules:
+	prim_secded_72_64_enc
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/hpdcache_rrarb.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/hpdcache_rrarb.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_rrarb
+
+Top level modules:
+	hpdcache_rrarb
+
+} {} {}} C:/KLTN/work/rtl/dcache/hpdcache_mshr.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/hpdcache_mshr.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_mshr
+-- Importing package hpdcache_pkg
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_mshr.sv(316): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_mshr.sv(316): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_mshr.sv(317): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_mshr.sv(362): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_mshr.sv(362): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_mshr.sv(363): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+
+Top level modules:
+	hpdcache_mshr
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/hpdcache_sram.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/hpdcache_sram.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_sram
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_sram.sv(27): (vlog-13314) Defaulting port 'wdata' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_sram.sv(31): (vlog-13314) Defaulting port 'err_inj_msk_i' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+
+Top level modules:
+	hpdcache_sram
+
+} {} {}} C:/KLTN/work/tb/dcache/tb_dc_002_word_offsets.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/tb/dcache/tb_dc_002_word_offsets.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling package tb_dc_002_word_offsets_sv_unit
+-- Importing package hpdcache_pkg
+-- Importing package dcache_tb_pkg
+-- Compiling module tb_dc_002_word_offsets
+
+Top level modules:
+	tb_dc_002_word_offsets
+
+} {} {}} C:/KLTN/work/rtl/dcache/domino_mht_ram.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/domino_mht_ram.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling package domino_mht_ram_sv_unit
+-- Importing package domino_pkg
+-- Compiling module domino_mht_ram
+
+Top level modules:
+	domino_mht_ram
+
+} {} {}} C:/KLTN/work/rtl/dcache/hpdcache_cmo.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/hpdcache_cmo.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_cmo
+-- Importing package hpdcache_pkg
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_cmo.sv(66): (vlog-13314) Defaulting port 'req_op_i' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_cmo.sv(559): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_cmo.sv(561): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_cmo.sv(563): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_cmo.sv(621): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_cmo.sv(625): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_cmo.sv(627): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_cmo.sv(623): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_cmo.sv(625): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_cmo.sv(627): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+
+Top level modules:
+	hpdcache_cmo
+
+} {} {}} C:/KLTN/work/rtl/integration/obi_to_hpdcache_adapter.sv {0 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/integration/obi_to_hpdcache_adapter.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module obi_to_hpdcache_adapter
+-- Importing package hpdcache_pkg
+** Error: C:/KLTN/work/rtl/integration/obi_to_hpdcache_adapter.sv(23): (vlog-13006) Could not find the package (cv32e40p_cache_pkg).  Design read will continue, but expect a cascade of errors after this failure.  Furthermore if you experience a vopt-7 error immediately before this error then please check the package names or the library search paths on the command line.
+** Error: C:/KLTN/work/rtl/integration/obi_to_hpdcache_adapter.sv(25): (vlog-2730) Undefined variable: 'DCACHE_PORT_DEMAND'.
+** Error: (vlog-13069) C:/KLTN/work/rtl/integration/obi_to_hpdcache_adapter.sv(61): near "hpd_req_o": syntax error, unexpected IDENTIFIER, expecting ')'.
+
+} {5.0 8.0} {}} C:/KLTN/work/rtl/dcache/domino_pkg.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/domino_pkg.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling package domino_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} C:/KLTN/work/rtl/dcache/hpdcache_core_arbiter.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/hpdcache_core_arbiter.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_core_arbiter
+-- Importing package hpdcache_pkg
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_core_arbiter.sv(48): (vlog-13314) Defaulting port 'core_req_valid_i' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_core_arbiter.sv(52): (vlog-13314) Defaulting port 'core_req_abort_i' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_core_arbiter.sv(54): (vlog-13314) Defaulting port 'core_req_pma_i' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+
+Top level modules:
+	hpdcache_core_arbiter
+
+} {} {}} C:/KLTN/work/rtl/dcache/utils/ecc/prim_secded_39_32_dec.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/utils/ecc/prim_secded_39_32_dec.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module prim_secded_39_32_dec
+
+Top level modules:
+	prim_secded_39_32_dec
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/hpdcache_sram_wmask.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/hpdcache_sram_wmask.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_sram_wmask
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_sram_wmask.sv(27): (vlog-13314) Defaulting port 'wdata' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_sram_wmask.sv(28): (vlog-13314) Defaulting port 'wmask' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_sram_wmask.sv(32): (vlog-13314) Defaulting port 'err_inj_msk_i' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+
+Top level modules:
+	hpdcache_sram_wmask
+
+} {} {}} C:/KLTN/work/rtl/dcache/hwpf_stride/hwpf_stride_wrapper.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/hwpf_stride/hwpf_stride_wrapper.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hwpf_stride_wrapper
+-- Importing package hwpf_stride_pkg
+-- Importing package hpdcache_pkg
+** Warning: C:/KLTN/work/rtl/dcache/hwpf_stride/hwpf_stride_wrapper.sv(61): (vlog-13314) Defaulting port 'hwpf_stride_base_i' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: C:/KLTN/work/rtl/dcache/hwpf_stride/hwpf_stride_wrapper.sv(65): (vlog-13314) Defaulting port 'hwpf_stride_param_i' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: C:/KLTN/work/rtl/dcache/hwpf_stride/hwpf_stride_wrapper.sv(69): (vlog-13314) Defaulting port 'hwpf_stride_throttle_i' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: C:/KLTN/work/rtl/dcache/hwpf_stride/hwpf_stride_wrapper.sv(189): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hwpf_stride/hwpf_stride_wrapper.sv(190): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hwpf_stride/hwpf_stride_wrapper.sv(190): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hwpf_stride/hwpf_stride_wrapper.sv(196): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hwpf_stride/hwpf_stride_wrapper.sv(197): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hwpf_stride/hwpf_stride_wrapper.sv(199): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hwpf_stride/hwpf_stride_wrapper.sv(200): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hwpf_stride/hwpf_stride_wrapper.sv(202): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hwpf_stride/hwpf_stride_wrapper.sv(203): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+
+Top level modules:
+	hwpf_stride_wrapper
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/hpdcache_sync_buffer.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/hpdcache_sync_buffer.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_sync_buffer
+
+Top level modules:
+	hpdcache_sync_buffer
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/hpdcache_lfsr.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/hpdcache_lfsr.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_lfsr
+
+Top level modules:
+	hpdcache_lfsr
+
+} {} {}} C:/KLTN/work/rtl/dcache/utils/hpdcache_mem_req_write_arbiter.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/utils/hpdcache_mem_req_write_arbiter.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_mem_req_write_arbiter
+
+Top level modules:
+	hpdcache_mem_req_write_arbiter
+
+} {} {}} C:/KLTN/work/rtl/dcache/utils/ecc/prim_secded_55_48_dec.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/utils/ecc/prim_secded_55_48_dec.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module prim_secded_55_48_dec
+
+Top level modules:
+	prim_secded_55_48_dec
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/hpdcache_fifo_reg.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/hpdcache_fifo_reg.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_fifo_reg
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_fifo_reg.sv(120): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_fifo_reg.sv(121): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_fifo_reg.sv(122): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_fifo_reg.sv(125): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_fifo_reg.sv(129): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_fifo_reg.sv(133): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_fifo_reg.sv(135): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+
+Top level modules:
+	hpdcache_fifo_reg
+
+} {} {}} C:/KLTN/work/rtl/dcache/utils/hpdcache_mem_req_read_arbiter.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/utils/hpdcache_mem_req_read_arbiter.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_mem_req_read_arbiter
+
+Top level modules:
+	hpdcache_mem_req_read_arbiter
+
+} {} {}} C:/KLTN/work/rtl/dcache/hpdcache_pkg.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/hpdcache_pkg.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling package hpdcache_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} C:/KLTN/work/rtl/dcache/utils/hpdcache_mem_resp_demux.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/utils/hpdcache_mem_resp_demux.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_mem_resp_demux
+** Warning: C:/KLTN/work/rtl/dcache/utils/hpdcache_mem_resp_demux.sv(50): (vlog-13314) Defaulting port 'mem_resp_ready_i' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+
+Top level modules:
+	hpdcache_mem_resp_demux
+
+} {} {}} C:/KLTN/work/rtl/dcache/hpdcache_uncached.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/hpdcache_uncached.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_uncached
+-- Importing package hpdcache_pkg
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_uncached.sv(54): (vlog-13314) Defaulting port 'req_op_i' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_uncached.sv(618): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_uncached.sv(618): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_uncached.sv(619): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_uncached.sv(619): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_uncached.sv(620): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_uncached.sv(621): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+
+Top level modules:
+	hpdcache_uncached
+
+} {} {}} C:/KLTN/work/rtl/dcache/domino_history_buffers.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/domino_history_buffers.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling package domino_history_buffers_sv_unit
+-- Importing package domino_pkg
+-- Compiling module domino_history_buffers
+
+Top level modules:
+	domino_history_buffers
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/hpdcache_prio_1hot_encoder.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/hpdcache_prio_1hot_encoder.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_prio_1hot_encoder
+
+Top level modules:
+	hpdcache_prio_1hot_encoder
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_wbyteenable_1rw.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_wbyteenable_1rw.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_sram_wbyteenable_1rw
+** Warning: C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_wbyteenable_1rw.sv(26): (vlog-13314) Defaulting port 'wdata' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_wbyteenable_1rw.sv(27): (vlog-13314) Defaulting port 'wbyteenable' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+
+Top level modules:
+	hpdcache_sram_wbyteenable_1rw
+
+} {} {}} C:/KLTN/work/tb/dcache/tb_dc_004_raw_hazard.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/tb/dcache/tb_dc_004_raw_hazard.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling package tb_dc_004_raw_hazard_sv_unit
+-- Importing package hpdcache_pkg
+-- Importing package dcache_tb_pkg
+-- Compiling module tb_dc_004_raw_hazard
+
+Top level modules:
+	tb_dc_004_raw_hazard
+
+} {} {}} C:/KLTN/work/rtl/dcache/hwpf_stride/hwpf_stride_pkg.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/hwpf_stride/hwpf_stride_pkg.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling package hwpf_stride_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} C:/KLTN/work/rtl/dcache/hpdcache_victim_sel.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/hpdcache_victim_sel.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_victim_sel
+-- Importing package hpdcache_pkg
+
+Top level modules:
+	hpdcache_victim_sel
+
+} {} {}} C:/KLTN/work/rtl/dcache/cv32e40p_dcache_wrapper.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/cv32e40p_dcache_wrapper.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module cv32e40p_dcache_wrapper
+-- Importing package hpdcache_pkg
+
+Top level modules:
+	cv32e40p_dcache_wrapper
+
+} {} {}} C:/KLTN/work/tb/dcache/tb_dc_006_clean_eviction.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/tb/dcache/tb_dc_006_clean_eviction.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling package tb_dc_006_clean_eviction_sv_unit
+-- Importing package hpdcache_pkg
+-- Importing package dcache_tb_pkg
+-- Compiling module tb_dc_006_clean_eviction
+
+Top level modules:
+	tb_dc_006_clean_eviction
+
+} {} {}} C:/KLTN/work/tb/dcache/tb_dc_007_plru_replacement.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/tb/dcache/tb_dc_007_plru_replacement.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling package tb_dc_007_plru_replacement_sv_unit
+-- Importing package hpdcache_pkg
+-- Importing package dcache_tb_pkg
+-- Compiling module tb_dc_007_plru_replacement
+
+Top level modules:
+	tb_dc_007_plru_replacement
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_wmask_ecc_1rw.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_wmask_ecc_1rw.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_sram_wmask_ecc_1rw
+** Warning: C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_wmask_ecc_1rw.sv(28): (vlog-13314) Defaulting port 'wdata' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_wmask_ecc_1rw.sv(29): (vlog-13314) Defaulting port 'wmask' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_wmask_ecc_1rw.sv(33): (vlog-13314) Defaulting port 'err_inj_msk_i' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+-- Importing package prim_secded_pkg
+
+Top level modules:
+	hpdcache_sram_wmask_ecc_1rw
+
+} {} {}} C:/KLTN/work/rtl/dcache/hpdcache_miss_handler.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/hpdcache_miss_handler.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_miss_handler
+-- Importing package hpdcache_pkg
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_miss_handler.sv(687): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache_miss_handler.sv(689): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+
+Top level modules:
+	hpdcache_miss_handler
+
+} {} {}} C:/KLTN/work/rtl/dcache/hpdcache.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/hpdcache.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache
+-- Importing package hpdcache_pkg
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache.sv(66): (vlog-13314) Defaulting port 'core_req_valid_i' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache.sv(70): (vlog-13314) Defaulting port 'core_req_abort_i' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: C:/KLTN/work/rtl/dcache/hpdcache.sv(72): (vlog-13314) Defaulting port 'core_req_pma_i' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+
+Top level modules:
+	hpdcache
+
+} {} {}} C:/KLTN/work/rtl/dcache/domino_xor_hash.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/domino_xor_hash.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling package domino_xor_hash_sv_unit
+-- Importing package domino_pkg
+-- Compiling module domino_xor_hash
+
+Top level modules:
+	domino_xor_hash
+
+} {} {}} C:/KLTN/work/rtl/dcache/hwpf_stride/hwpf_stride_arb.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/hwpf_stride/hwpf_stride_arb.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hwpf_stride_arb
+-- Importing package hpdcache_pkg
+
+Top level modules:
+	hwpf_stride_arb
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/hpdcache_demux.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/hpdcache_demux.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_demux
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_demux.sv(60): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_demux.sv(60): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_demux.sv(61): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_demux.sv(67): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_demux.sv(67): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+** Warning: C:/KLTN/work/rtl/dcache/common/hpdcache_demux.sv(68): (vlog-2583) [SVCHK] - Extra checking for conflicts with always_comb and always_latch variables is done at vopt time.
+
+Top level modules:
+	hpdcache_demux
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/hpdcache_data_downsize.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/hpdcache_data_downsize.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_data_downsize
+-- Importing package hpdcache_pkg
+
+Top level modules:
+	hpdcache_data_downsize
+
+} {} {}} C:/KLTN/work/tb/dcache/tb_dc_003_store_bytes.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/tb/dcache/tb_dc_003_store_bytes.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling package tb_dc_003_store_bytes_sv_unit
+-- Importing package hpdcache_pkg
+-- Importing package dcache_tb_pkg
+-- Compiling module tb_dc_003_store_bytes
+
+Top level modules:
+	tb_dc_003_store_bytes
+
+} {} {}} C:/KLTN/work/rtl/dcache/utils/ecc/prim_secded_39_32_enc.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/utils/ecc/prim_secded_39_32_enc.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module prim_secded_39_32_enc
+
+Top level modules:
+	prim_secded_39_32_enc
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_ecc_1rw.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_ecc_1rw.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_sram_ecc_1rw
+** Warning: C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_ecc_1rw.sv(28): (vlog-13314) Defaulting port 'wdata' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_ecc_1rw.sv(32): (vlog-13314) Defaulting port 'err_inj_msk_i' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+-- Importing package prim_secded_pkg
+
+Top level modules:
+	hpdcache_sram_ecc_1rw
+
+} {} {}} C:/KLTN/work/tb/dcache/tb_dc_001_smoke.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/tb/dcache/tb_dc_001_smoke.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling package tb_dc_001_smoke_sv_unit
+-- Importing package hpdcache_pkg
+-- Importing package dcache_tb_pkg
+-- Compiling module tb_dc_001_smoke
+
+Top level modules:
+	tb_dc_001_smoke
+
+} {} {}} C:/KLTN/work/tb/dcache/tb_dc_008_full_capacity.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/tb/dcache/tb_dc_008_full_capacity.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling package tb_dc_008_full_capacity_sv_unit
+-- Importing package hpdcache_pkg
+-- Importing package dcache_tb_pkg
+-- Compiling module tb_dc_008_full_capacity
+
+Top level modules:
+	tb_dc_008_full_capacity
+
+} {} {}} C:/KLTN/work/rtl/dcache/hpdcache_cbuf.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/hpdcache_cbuf.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_cbuf
+-- Importing package hpdcache_pkg
+
+Top level modules:
+	hpdcache_cbuf
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_wbyteenable_ecc_1rw.sv {2 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_wbyteenable_ecc_1rw.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_sram_wbyteenable_ecc_1rw
+** Warning: C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_wbyteenable_ecc_1rw.sv(28): (vlog-13314) Defaulting port 'wdata' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_wbyteenable_ecc_1rw.sv(29): (vlog-13314) Defaulting port 'wbyteenable' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+** Warning: C:/KLTN/work/rtl/dcache/common/macros/behav/hpdcache_sram_wbyteenable_ecc_1rw.sv(33): (vlog-13314) Defaulting port 'err_inj_msk_i' kind to 'var' rather than 'wire' due to default compile option setting of -svinputport=relaxed.
+-- Importing package prim_secded_pkg
+
+Top level modules:
+	hpdcache_sram_wbyteenable_ecc_1rw
+
+} {} {}} C:/KLTN/work/rtl/dcache/domino_prefetcher_top.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/domino_prefetcher_top.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling package domino_prefetcher_top_sv_unit
+-- Importing package domino_pkg
+-- Compiling module domino_prefetcher_top
+
+Top level modules:
+	domino_prefetcher_top
+
+} {} {}} C:/KLTN/work/tb/dcache/tb_dc_005_writeback_eviction.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/tb/dcache/tb_dc_005_writeback_eviction.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling package tb_dc_005_writeback_eviction_sv_unit
+-- Importing package hpdcache_pkg
+-- Importing package dcache_tb_pkg
+-- Compiling module tb_dc_005_writeback_eviction
+
+Top level modules:
+	tb_dc_005_writeback_eviction
+
+} {} {}} C:/KLTN/work/rtl/dcache/common/hpdcache_data_upsize.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/common/hpdcache_data_upsize.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module hpdcache_data_upsize
+-- Importing package hpdcache_pkg
+
+Top level modules:
+	hpdcache_data_upsize
+
+} {} {}} C:/KLTN/work/rtl/dcache/utils/ecc/prim_secded_pkg.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/utils/ecc/prim_secded_pkg.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling package prim_secded_pkg
+
+Top level modules:
+	--none--
+
+} {} {}} C:/KLTN/work/rtl/dcache/utils/ecc/prim_secded_55_48_enc.sv {1 {vlog -work work -vopt -sv +incdir+C:/KLTN/work/rtl/dcache/include +incdir+C:/KLTN/work/rtl/dcache/utils/ecc +incdir+C:/KLTN/work/tb/dcache -stats=none C:/KLTN/work/rtl/dcache/utils/ecc/prim_secded_55_48_enc.sv
+Questa Intel Starter FPGA Edition-64 vlog 2023.3 Compiler 2023.07 Jul 17 2023
+-- Compiling module prim_secded_55_48_enc
+
+Top level modules:
+	prim_secded_55_48_enc
+
+} {} {}}

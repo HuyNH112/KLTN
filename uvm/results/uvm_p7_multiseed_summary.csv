@@ -1,0 +1,4 @@
+seed,mode,exec_cycles,b_reorder_cnt,r_interleave_cnt,domino_fire_cnt,data_mismatch,signature
+1,WT_PIPELINED,6854,18,52,70,0,0x4921ea29
+2,   WB_STRESS,8479,0,162,122,0,0x4921ea29
+3,   WB_STRESS,8479,0,66,114,0,0x4921ea29

@@ -1,0 +1,2 @@
+"dc_rd_miss_pf0","dc_rd_miss_pf1","miss_coverage_pct","exec_cycles_pf0","exec_cycles_pf1","speedup","ld_lat_pf0","ld_lat_pf1","amat_data_meas_pf0","amat_data_meas_pf1","pf_pred_accuracy","pf_fetch_accuracy","pf_timely","pf_late","pf_filtered_used","axi_ar_dc_pf0","axi_ar_dc_pf1"
+"92","76","17.39","4855","5169","0.9393","5.588","5.257","5.588","5.257","0.7358","0.8537","34","1","4","92","138"

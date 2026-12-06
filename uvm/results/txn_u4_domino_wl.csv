@@ -1,0 +1,2 @@
+test_name,status,strict_errors,warnings,obs_ifetch,obs_load,obs_store,obs_ic_ar,obs_dc_ar,obs_dc_aw,obs_domino_fire,obs_domino_pf_req
+uvm_domino_perf_test,PASS,0,0,17340,1044,226,64,613,98,73,48

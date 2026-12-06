@@ -1,0 +1,5 @@
+profile,ar_delay,r_latency,exec_cycles,ic_hit_pct,dc_hit_pct,if_lat_avg,ld_lat_avg,dc_refill_avg,domino_fire,port1_pf_req,r_interleaves,arb_contentions,signature
+NO_WAIT,0,0,5258,96.18,62.34,2.428,5.257,10.377,143,91,0,2,0x4921ea29
+FIXED_WAIT,3,6,8019,96.18,69.62,2.884,6.663,19.076,122,84,90,7,0x4921ea29
+LONG_WAIT,10,14,11112,96.18,68.35,3.320,8.854,26.759,113,76,72,57,0x4921ea29
+RANDOM_WAIT,2,4,8479,96.18,69.30,3.340,9.033,28.235,114,77,118,11,0x4921ea29

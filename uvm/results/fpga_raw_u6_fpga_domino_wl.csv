@@ -1,0 +1,2 @@
+test_name,status,cycles,instr_req,ic_hit,ic_miss,load_req,store_req,dc_rd_miss,dc_wr_miss,domino_fire,dc_pf_req,axi_ar_ic,axi_ar_dc,axi_aw_wb8,signature
+uvm_domino_perf_test,PASS,17323,8670,8638,32,522,113,253,39,73,48,32,308,29,0x4921ea29

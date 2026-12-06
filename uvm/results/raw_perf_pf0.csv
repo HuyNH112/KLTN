@@ -1,0 +1,2 @@
+test_name,status,cycles,instr_req,ic_hit,ic_miss,load_req,store_req,dc_rd_miss,dc_wr_miss,domino_fire,dc_pf_req,axi_ar_ic,axi_ar_dc,axi_aw_wb8,signature
+uvm_full_l1_basic_test,PASS,4944,1808,1739,69,187,129,92,37,0,0,69,92,48,0x4921ea29

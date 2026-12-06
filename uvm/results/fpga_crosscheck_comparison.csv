@@ -1,0 +1,5 @@
+"test","behav_cycles","fpga_cycles","delta_cycles","behav_ifetch","fpga_ifetch","behav_loads","fpga_loads","behav_stores","fpga_stores","behav_ic_miss","fpga_ic_miss","behav_dc_miss","fpga_dc_miss","behav_sig","fpga_sig","UVM_ERROR","vsim_Errors","equivalence"
+"uvm_full_l1_basic_test","5258","5258","0","1808","1808","187","187","129","129","69","69","76","76","0x4921ea29","0x4921ea29","0","0","IDENTICAL (100%)"
+"uvm_soc_sideband_smoke_test","8943","8943","0","3160","3160","252","252","162","162","72","72","101","101","0x4921ea29","0x4921ea29","0","0","IDENTICAL (100%)"
+"uvm_p3_writeback_directed_test","4594","4594","0","1808","1808","187","187","129","129","69","69","56","56","0x4921ea29","0x4921ea29","0","0","IDENTICAL (100%)"
+"uvm_domino_perf_test","17323","17323","0","8670","8670","522","522","113","113","32","32","253","253","0x4921ea29","0x4921ea29","0","0","IDENTICAL (100%)"

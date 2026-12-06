@@ -1,0 +1,2 @@
+test_name,status,cycles,instr_req,ic_hit,ic_miss,load_req,store_req,dc_rd_miss,dc_wr_miss,domino_fire,dc_pf_req,axi_ar_ic,axi_ar_dc,axi_aw_wb8,signature
+uvm_p7_random_locality_test,PASS,8479,1808,1739,69,187,129,63,36,114,75,69,98,48,0x4921ea29

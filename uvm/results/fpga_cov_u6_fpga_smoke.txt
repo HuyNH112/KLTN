@@ -1,0 +1,16 @@
+UVM Functional Coverage Summary (class-counter bins, Questa Starter safe)
+bench=soc_sideband_smoke cache_mode=FULL_L1 prefetch_en=0 default_wb=1
+TOTAL: 57 / 61 bins hit (93.4%)
+  SYS      3 / 4
+  CORE     12 / 14
+  POLICY   5 / 5
+  ICACHE   5 / 5
+  DCACHE   11 / 11
+  DOMINO   6 / 6
+  AXI4     7 / 8
+  CTRL     8 / 8
+UNHIT BINS:
+  - SYS_MID_RESET (SYS)
+  - CORE_LOAD_MISALIGNED_SPLIT (CORE)
+  - CORE_STORE_MISALIGNED_SPLIT (CORE)
+  - AXI_B_REORDER (AXI4)

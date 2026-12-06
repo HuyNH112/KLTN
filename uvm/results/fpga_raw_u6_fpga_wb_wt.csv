@@ -1,0 +1,2 @@
+test_name,status,cycles,instr_req,ic_hit,ic_miss,load_req,store_req,dc_rd_miss,dc_wr_miss,domino_fire,dc_pf_req,axi_ar_ic,axi_ar_dc,axi_aw_wb8,signature
+uvm_p3_writeback_directed_test,PASS,4594,1808,1739,69,187,129,56,70,73,50,69,87,9,0x4921ea29

@@ -1,0 +1,5 @@
+workload,cycles_pf0,cycles_pf1,miss_pf0,miss_pf1,pf_issued,useful,miss_coverage_pct,accuracy_pct,overpred_pct,timeliness_pct,speedup,signature
+WL-1_PointerChase,2501,2215,16,1,17,15,93.75,88.24,12.50,100.00,1.1291,0xb741ed1a
+WL-2_DivergentMHT2,2152,2056,13,5,13,8,61.54,61.54,38.46,100.00,1.0467,0xbb0fde83
+WL-3_HighLatDRAM,3921,3123,16,2,15,14,87.50,93.33,6.25,100.00,1.2555,0xa7387bc3
+WL-4_BaseControl,811,811,8,8,0,0,0.00,100.00,0.00,100.00,1.0000,0xf00d0204

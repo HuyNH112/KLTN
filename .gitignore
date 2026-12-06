@@ -1,0 +1,32 @@
+# QuestaSim / ModelSim build & simulation artifacts
+work/
+work_*/
+*_lib/
+@_opt/
+*.wlf
+*.vcd
+*.ucdb
+*.vstf
+*.qpg
+*.log
+transcript
+modelsim.ini
+vsim.wlf
+
+# Compiled firmware binaries
+*.elf
+*.bin
+*.dump
+*.o
+
+# Microsoft Office temp / lock files
+~$*
+~WRL*.tmp
+*.tmp
+*.bak
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc

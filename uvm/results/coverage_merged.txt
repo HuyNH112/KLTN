@@ -1,0 +1,10 @@
+MERGED functional coverage across 13 runs (U1..U5): 61 / 61 bins (100%)
+  SYS      4 / 4
+  CORE     14 / 14
+  POLICY   5 / 5
+  ICACHE   5 / 5
+  DCACHE   11 / 11
+  DOMINO   6 / 6
+  AXI4     8 / 8
+  CTRL     8 / 8
+UNHIT BINS:
