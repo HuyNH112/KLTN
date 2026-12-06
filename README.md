@@ -32,6 +32,7 @@ Hệ thống tích hợp phân hệ bộ nhớ đệm mức L1 (Harvard) vào l�
 │   ├── specs.md                              # Đặc tả kỹ thuật hệ thống
 │   ├── ICache_Testplan.xlsx                  # Kế hoạch kiểm thử đơn vị I-Cache
 │   ├── HPdcache_testplan.xlsx                # Kế hoạch kiểm thử đơn vị D-Cache
+│   ├── UVM_Testplan.xlsx                     # Kế hoạch kiểm thử hệ thống UVM 1.1d (U1–U6, 61/61 bins)
 │   ├── KẾT QUẢ MÔ PHỎNG CÁC TESTCASE *.docx  # Báo cáo kết quả kiểm thử đơn vị
 │   ├── figures/                              # Toàn bộ sơ đồ kiến trúc, biểu đồ & 9 ảnh waveform
 │   └── reports/                              # Ghi chú thiết kế & kết quả Domino Prefetcher
