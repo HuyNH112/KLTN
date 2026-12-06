@@ -22,7 +22,20 @@ Hệ thống tích hợp phân hệ bộ nhớ đệm mức L1 (Harvard) vào l�
 
 ---
 
-## 2. Cấu trúc thư mục
+## 2. Sơ đồ Kiến trúc Kiểm chứng (I-Cache, HPDcache + Domino & SoC UVM 1.1d)
+
+### 2.1. L1 I-Cache Verification Architecture (`IC-001` – `IC-013`)
+![L1 I-Cache Verification Architecture](docs/figures/tb_arch_icache.png)
+
+### 2.2. L1 D-Cache (HPDcache + Domino) Verification Architecture (`DC-001` – `DC-008` & `WL-1` – `WL-4`)
+![L1 D-Cache Verification Architecture](docs/figures/tb_arch_hpdcache.png)
+
+### 2.3. SoC-Level UVM 1.1d + SVA Verification Architecture (`U1` – `U6`)
+![SoC UVM Verification Architecture](docs/figures/tb_arch_uvm.png)
+
+---
+
+## 3. Cấu trúc thư mục
 
 ```text
 .
@@ -54,7 +67,7 @@ Hệ thống tích hợp phân hệ bộ nhớ đệm mức L1 (Harvard) vào l�
 
 ---
 
-## 3. Hướng dẫn chạy lại mô phỏng (QuestaSim 2023.3)
+## 4. Hướng dẫn chạy lại mô phỏng (QuestaSim 2023.3)
 
 ```powershell
 # Chạy một bài kiểm thử UVM đơn lẻ (mặc định dùng integration_rtl.f)
