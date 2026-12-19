@@ -1,0 +1,20 @@
+Fitter Status : Successful - Fri Dec 18 10:05:15 2026
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : proj_de10_01b_domino_opt
+Top-level Entity Name : de10_b1b_domino_opt_bist_top
+Family : Cyclone V
+Device : 5CSXFC6D6F31C6
+Timing Models : Final
+Logic utilization (in ALMs) : 122 / 41,910 ( < 1 % )
+Total registers : 142
+Total pins : 67 / 499 ( 13 % )
+Total virtual pins : 0
+Total block memory bits : 5,120 / 5,662,720 ( < 1 % )
+Total RAM Blocks : 2 / 553 ( < 1 % )
+Total DSP Blocks : 0 / 112 ( 0 % )
+Total HSSI RX PCSs : 0 / 9 ( 0 % )
+Total HSSI PMA RX Deserializers : 0 / 9 ( 0 % )
+Total HSSI TX PCSs : 0 / 9 ( 0 % )
+Total HSSI PMA TX Serializers : 0 / 9 ( 0 % )
+Total PLLs : 0 / 15 ( 0 % )
+Total DLLs : 0 / 4 ( 0 % )

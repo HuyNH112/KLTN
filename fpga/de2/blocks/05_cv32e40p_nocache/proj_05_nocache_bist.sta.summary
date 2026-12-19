@@ -1,0 +1,69 @@
+------------------------------------------------------------
+TimeQuest Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow Model Setup 'clk_25'
+Slack : 8.365
+TNS   : 0.000
+
+Type  : Slow Model Setup 'CLOCK_50'
+Slack : 19.379
+TNS   : 0.000
+
+Type  : Slow Model Hold 'CLOCK_50'
+Slack : 0.391
+TNS   : 0.000
+
+Type  : Slow Model Hold 'clk_25'
+Slack : 0.391
+TNS   : 0.000
+
+Type  : Slow Model Recovery 'clk_25'
+Slack : 36.906
+TNS   : 0.000
+
+Type  : Slow Model Removal 'clk_25'
+Slack : 2.388
+TNS   : 0.000
+
+Type  : Slow Model Minimum Pulse Width 'CLOCK_50'
+Slack : 9.000
+TNS   : 0.000
+
+Type  : Slow Model Minimum Pulse Width 'clk_25'
+Slack : 18.077
+TNS   : 0.000
+
+Type  : Fast Model Setup 'CLOCK_50'
+Slack : 19.665
+TNS   : 0.000
+
+Type  : Fast Model Setup 'clk_25'
+Slack : 26.131
+TNS   : 0.000
+
+Type  : Fast Model Hold 'CLOCK_50'
+Slack : 0.215
+TNS   : 0.000
+
+Type  : Fast Model Hold 'clk_25'
+Slack : 0.215
+TNS   : 0.000
+
+Type  : Fast Model Recovery 'clk_25'
+Slack : 38.174
+TNS   : 0.000
+
+Type  : Fast Model Removal 'clk_25'
+Slack : 1.476
+TNS   : 0.000
+
+Type  : Fast Model Minimum Pulse Width 'CLOCK_50'
+Slack : 9.000
+TNS   : 0.000
+
+Type  : Fast Model Minimum Pulse Width 'clk_25'
+Slack : 17.981
+TNS   : 0.000
+
+------------------------------------------------------------

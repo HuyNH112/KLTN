@@ -196,8 +196,8 @@ module l2_axi_arbiter
   assign dc_mem_resp_read_o.mem_resp_r_error  = axi_rresp_i[1] ? HPDCACHE_MEM_RESP_NOK
                                                                : HPDCACHE_MEM_RESP_OK;
 
-  assign axi_rready_o = axi_rvalid_i ? (r_is_ic ? ic_mem_rready_i : dc_mem_resp_read_ready_i)
-                                     : 1'b1;
+  // Route RREADY strictly by RID MSB without combinational dependency on axi_rvalid_i
+  assign axi_rready_o = r_is_ic ? ic_mem_rready_i : dc_mem_resp_read_ready_i;
 
   // ---------------------------------------------------------------------------
   // 3. Write Channels (AW, W, B) - Exclusive to L1 DCache (ICache is Read-Only)

@@ -30,3 +30,17 @@ vsim.wlf
 Thumbs.db
 __pycache__/
 *.pyc
+
+# Quartus Prime / II generated build artifacts
+db/
+incremental_db/
+output_files/
+*.sof
+*.pof
+*.rpt
+*.jdi
+*.done
+*.sld
+*.smsg
+*.qws
+fpga/tools/

@@ -1,0 +1,17 @@
+Analysis & Synthesis Status : Successful - Fri Dec 11 12:41:16 2026
+Quartus Prime Version : 18.1.0 Build 625 09/12/2018 SJ Lite Edition
+Revision Name : proj_with_cache
+Top-level Entity Name : cv32e40p_with_cache
+Family : Cyclone V
+Logic utilization (in ALMs) : N/A
+Total registers : 14720
+Total pins : 1
+Total virtual pins : 581
+Total block memory bits : 220,160
+Total DSP Blocks : 10
+Total HSSI RX PCSs : 0
+Total HSSI PMA RX Deserializers : 0
+Total HSSI TX PCSs : 0
+Total HSSI PMA TX Serializers : 0
+Total PLLs : 0
+Total DLLs : 0

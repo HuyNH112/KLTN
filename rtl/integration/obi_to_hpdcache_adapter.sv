@@ -136,10 +136,13 @@ module obi_to_hpdcache_adapter
                         ? slot_err_q[head_q]
                         : (rsp_matches_head && hpd_rsp_i.error);
 
-  // Domino prefetcher miss-address resolution across up to 2 outstanding reads
-  assign miss_slot = (slot_valid_q[head_q] && !slot_we_q[head_q] && !slot_miss_seen_q[head_q])
-                     ? head_q
-                     : ((slot_valid_q[~head_q] && !slot_we_q[~head_q]) ? ~head_q : head_q);
+  // Domino prefetcher miss-address resolution across up to 2 outstanding reads:
+  // Exclude head_q if it is already retiring as a Hit (obi_rvalid_o) or already done/seen.
+  wire head_can_miss = slot_valid_q[head_q] && slot_sent_q[head_q] && !slot_we_q[head_q] &&
+                       !slot_done_q[head_q] && !slot_miss_seen_q[head_q] && !obi_rvalid_o;
+  wire tail_can_miss = slot_valid_q[~head_q] && slot_sent_q[~head_q] && !slot_we_q[~head_q] &&
+                       !slot_done_q[~head_q] && !slot_miss_seen_q[~head_q];
+  assign miss_slot   = head_can_miss ? head_q : (tail_can_miss ? ~head_q : head_q);
 
   // ---------------------------------------------------------------------------
   // 2-Slot ROB Sequential State Management
